@@ -44,7 +44,7 @@
 
 B.Tech — Computer Science and Engineering (2024–2028)
 
-CGPA: 9.29/10
+
 
 ## Certifications
 
